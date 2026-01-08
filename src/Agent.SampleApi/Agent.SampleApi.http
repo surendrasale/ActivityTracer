@@ -1,0 +1,6 @@
+@Agent.SampleApi_HostAddress = http://localhost:5015
+
+GET {{Agent.SampleApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

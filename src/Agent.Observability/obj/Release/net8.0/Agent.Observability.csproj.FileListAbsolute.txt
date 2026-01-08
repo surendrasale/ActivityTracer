@@ -1,0 +1,13 @@
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.csproj.AssemblyReference.cache
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.AssemblyInfoInputs.cache
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.AssemblyInfo.cs
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.csproj.CoreCompileInputs.cache
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.sourcelink.json
+/workspace/src/Agent.Observability/bin/Release/net8.0/Agent.Observability.deps.json
+/workspace/src/Agent.Observability/bin/Release/net8.0/Agent.Observability.dll
+/workspace/src/Agent.Observability/bin/Release/net8.0/Agent.Observability.pdb
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.dll
+/workspace/src/Agent.Observability/obj/Release/net8.0/refint/Agent.Observability.dll
+/workspace/src/Agent.Observability/obj/Release/net8.0/Agent.Observability.pdb
+/workspace/src/Agent.Observability/obj/Release/net8.0/ref/Agent.Observability.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "x0WgaslcQiichRXjAeDu47cXEa4jaRx4Ur/LthXP7Hs=",
+  "Source": "Agent.SampleApi",
+  "BasePath": "_content/Agent.SampleApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
