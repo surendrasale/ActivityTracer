@@ -1,0 +1,16 @@
+/workspace/src/AgentTracing.OpenTelemetry/bin/Debug/net8.0/AgentTracing.OpenTelemetry.deps.json
+/workspace/src/AgentTracing.OpenTelemetry/bin/Debug/net8.0/AgentTracing.OpenTelemetry.dll
+/workspace/src/AgentTracing.OpenTelemetry/bin/Debug/net8.0/AgentTracing.OpenTelemetry.pdb
+/workspace/src/AgentTracing.OpenTelemetry/bin/Debug/net8.0/AgentTracing.Core.dll
+/workspace/src/AgentTracing.OpenTelemetry/bin/Debug/net8.0/AgentTracing.Core.pdb
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.csproj.AssemblyReference.cache
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.AssemblyInfoInputs.cache
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.AssemblyInfo.cs
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.csproj.CoreCompileInputs.cache
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.sourcelink.json
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTra.9807CFA3.Up2Date
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.dll
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/refint/AgentTracing.OpenTelemetry.dll
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/AgentTracing.OpenTelemetry.pdb
+/workspace/src/AgentTracing.OpenTelemetry/obj/Debug/net8.0/ref/AgentTracing.OpenTelemetry.dll

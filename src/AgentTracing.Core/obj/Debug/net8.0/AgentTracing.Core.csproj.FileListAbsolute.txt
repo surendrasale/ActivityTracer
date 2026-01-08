@@ -1,0 +1,13 @@
+/workspace/src/AgentTracing.Core/bin/Debug/net8.0/AgentTracing.Core.deps.json
+/workspace/src/AgentTracing.Core/bin/Debug/net8.0/AgentTracing.Core.dll
+/workspace/src/AgentTracing.Core/bin/Debug/net8.0/AgentTracing.Core.pdb
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.csproj.AssemblyReference.cache
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.AssemblyInfoInputs.cache
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.AssemblyInfo.cs
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.csproj.CoreCompileInputs.cache
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.sourcelink.json
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.dll
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/refint/AgentTracing.Core.dll
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/AgentTracing.Core.pdb
+/workspace/src/AgentTracing.Core/obj/Debug/net8.0/ref/AgentTracing.Core.dll

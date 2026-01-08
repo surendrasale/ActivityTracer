@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/AgentTracing.Sample.props" />
+</Project>

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "OdE27nh+rWpP0CfopqFL++T2NmtiiEAcey25YtcvKJk=",
+  "Source": "AgentTracing.Sample",
+  "BasePath": "_content/AgentTracing.Sample",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
